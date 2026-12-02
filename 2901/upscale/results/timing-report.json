@@ -1,0 +1,50 @@
+{
+ "realesrgan-anime6b": {
+  "float32": {
+   "ms_per_out_mp": 94.65,
+   "total_s": 1.7319,
+   "out_mp": 18.299,
+   "rerun_diff_pixels_total": 0,
+   "rerun_max_abs": 0
+  },
+  "float16": {
+   "ms_per_out_mp": 44.8,
+   "total_s": 0.8198,
+   "out_mp": 18.299,
+   "rerun_diff_pixels_total": 0,
+   "rerun_max_abs": 0
+  }
+ },
+ "realesr-animevideov3": {
+  "float32": {
+   "ms_per_out_mp": 5.79,
+   "total_s": 0.106,
+   "out_mp": 18.299,
+   "rerun_diff_pixels_total": 0,
+   "rerun_max_abs": 0
+  },
+  "float16": {
+   "ms_per_out_mp": 3.61,
+   "total_s": 0.0661,
+   "out_mp": 18.299,
+   "rerun_diff_pixels_total": 0,
+   "rerun_max_abs": 0
+  }
+ },
+ "realcugan-up2x-nodenoise": {
+  "float32": {
+   "ms_per_out_mp": 62.66,
+   "total_s": 1.1472,
+   "out_mp": 18.31,
+   "rerun_diff_pixels_total": 222822,
+   "rerun_max_abs": 1
+  },
+  "float16": {
+   "ms_per_out_mp": 35.0,
+   "total_s": 0.6408,
+   "out_mp": 18.31,
+   "rerun_diff_pixels_total": 1023492,
+   "rerun_max_abs": 2
+  }
+ }
+}

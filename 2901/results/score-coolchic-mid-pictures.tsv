@@ -1,0 +1,6 @@
+candidate	id	group	pixels	bytes	gpu_bytes	encode_ms	identical	psnr	ssim	ssimulacra2	native_ns	wasm_ns	peak_bytes	native_hash	wasm_hash	note
+coolchic-mid	zonked-foggy	painted	2073600	110646	8294400	0.0	false	35.766	0.86437	42.357						
+coolchic-mid	kutejnikov-ruins	painted	2073600	16038	8294400	0.0	false	44.996	0.96308	69.594						
+coolchic-mid	hiroshige-shono	painted	914112	128863	3656448	0.0	false	34.682	0.91337	59.609						
+coolchic-mid	wesnoth-gwiti	portrait	948640	25247	3794560	0.0	false	45.035	0.99580	79.636						
+coolchic-mid	boucher-head	portrait	614550	24579	2458200	0.0	false	35.910	0.83366	50.557						

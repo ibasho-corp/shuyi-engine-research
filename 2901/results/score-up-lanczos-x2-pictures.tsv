@@ -1,0 +1,16 @@
+candidate	id	group	pixels	bytes	gpu_bytes	encode_ms	identical	psnr	ssim	ssimulacra2	native_ns	wasm_ns	peak_bytes	native_hash	wasm_hash	note
+up-lanczos-x2	zonked-foggy	painted	2073600	2963146	8294400	0.0	false	34.235	0.82850	65.181						
+up-lanczos-x2	kutejnikov-ruins	painted	2073600	563798	8294400	0.0	false	47.379	0.97963	87.640						
+up-lanczos-x2	zonked-breeze	painted	2073600	883483	8294400	0.0	false	42.129	0.98920	78.406						
+up-lanczos-x2	zonked-canyon	painted	2073600	3048647	8294400	0.0	false	36.857	0.94905	69.659						
+up-lanczos-x2	codeinferno-halloween	painted	2073600	783063	8294400	0.0	false	49.459	0.99667	88.770						
+up-lanczos-x2	cole-oxbow	painted	1440000	1729036	5760000	0.0	false	38.628	0.93524	75.253						
+up-lanczos-x2	hiroshige-shono	painted	914112	1614853	3656448	0.0	false	29.212	0.80311	62.656						
+up-lanczos-x2	duncanson-kashmir	painted	1440000	1849941	5760000	0.0	false	37.391	0.92383	74.180						
+up-lanczos-x2	zonked-portrait	portrait	561600	768925	2246400	0.0	false	31.126	0.93297	65.513						
+up-lanczos-x2	wesnoth-gwiti	portrait	948640	383182	3794560	0.0	false	33.311	0.98342	68.122						
+up-lanczos-x2	pauliuw-demon	portrait	721224	382319	2884896	0.0	false	35.581	0.98490	77.335						
+up-lanczos-x2	hyptosis-faces	portrait	73728	140578	294912	0.0	false	23.548	0.82197	34.894						
+up-lanczos-x2	vermeer-study	portrait	796532	1009820	3186128	0.0	false	37.879	0.88911	70.013						
+up-lanczos-x2	boucher-head	portrait	613700	840543	2454800	0.0	false	36.168	0.85128	74.746						
+up-lanczos-x2	sharaku-oniji	portrait	432000	641658	1728000	0.0	false	32.706	0.88789	66.939						

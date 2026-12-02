@@ -1,13 +1,15 @@
-# Shuyi Engine: reverse-engineering research materials
+# Shuyi Engine: research materials
 
-The scripts, fixture crates and results of four experiments run for
+The scripts, fixture crates and results of Shuyi Engine's research. The
+first are four experiments run for
 [Shuyi Engine](https://github.com/ibasho-corp/shuyi-engine)'s *Public demo
 defenses* track. They lived in the engine at `tools/research/` until
 engine ticket 2093 moved them here, with their history, so that the
 engine's builds and CI no longer carry them.
 
-The findings are the engine's reports; this repository only holds what
-reproduces them.
+For those four, the findings are the engine's reports, and this
+repository holds what reproduces them. A later study may keep its full
+report here too, beside the engine's summary of its result.
 
 | Folder | Engine ticket | Report |
 | --- | --- | --- |
@@ -18,6 +20,13 @@ reproduces them.
 
 The track's closing report is the engine's
 [2917](https://github.com/ibasho-corp/shuyi-engine/blob/f4b902f89e317504bcf1a4fc3544517923ca1c77/docs/research/2917-reverse-engineering-angles-not-yet-covered.md).
+
+Later studies of other tracks keep their materials here too, each in its
+own folder with a README that says how to run it:
+
+| Folder | Engine ticket | Report |
+| --- | --- | --- |
+| [`2901/`](2901/) | 2901, better game images with machine learning, measured against JPEG XL (it failed) | [`2901/report.md`](2901/report.md); the engine's result is [`2901-better-images.md`](https://github.com/ibasho-corp/shuyi-engine/blob/main/docs/research/2901-better-images.md) |
 
 ## Running them
 

@@ -1,0 +1,16 @@
+candidate	id	group	pixels	bytes	gpu_bytes	encode_ms	identical	psnr	ssim	ssimulacra2	native_ns	wasm_ns	peak_bytes	native_hash	wasm_hash	note
+up-nearest-x2	zonked-foggy	painted	2073600	1186352	8294400	0.0	false	34.005	0.82846	67.837						
+up-nearest-x2	kutejnikov-ruins	painted	2073600	330902	8294400	0.0	false	45.940	0.97820	86.238						
+up-nearest-x2	zonked-breeze	painted	2073600	362333	8294400	0.0	false	39.468	0.98291	77.525						
+up-nearest-x2	zonked-canyon	painted	2073600	1271672	8294400	0.0	false	35.128	0.93584	70.524						
+up-nearest-x2	codeinferno-halloween	painted	2073600	415552	8294400	0.0	false	44.680	0.99106	86.433						
+up-nearest-x2	cole-oxbow	painted	1440000	745547	5760000	0.0	false	37.804	0.92622	75.971						
+up-nearest-x2	hiroshige-shono	painted	914112	627913	3656448	0.0	false	28.133	0.77806	64.068						
+up-nearest-x2	duncanson-kashmir	painted	1440000	771006	5760000	0.0	false	36.540	0.91623	74.936						
+up-nearest-x2	zonked-portrait	portrait	561600	300558	2246400	0.0	false	29.089	0.91472	66.115						
+up-nearest-x2	wesnoth-gwiti	portrait	948640	146731	3794560	0.0	false	30.022	0.97509	65.968						
+up-nearest-x2	pauliuw-demon	portrait	721224	137877	2884896	0.0	false	31.903	0.97910	72.114						
+up-nearest-x2	hyptosis-faces	portrait	73728	47042	294912	0.0	false	22.514	0.82332	37.154						
+up-nearest-x2	vermeer-study	portrait	796532	425331	3186128	0.0	false	37.193	0.88883	72.565						
+up-nearest-x2	boucher-head	portrait	613700	349609	2454800	0.0	false	35.790	0.84994	75.903						
+up-nearest-x2	sharaku-oniji	portrait	432000	258429	1728000	0.0	false	30.296	0.87134	69.276						

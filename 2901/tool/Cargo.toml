@@ -1,0 +1,70 @@
+# Engine ticket 2901's measuring tool: the test set, every candidate format
+# on it, the engine's own decoders timed natively and in wasm32, and the
+# tables of `../report.md`. Its own workspace; never part of the engine.
+[package]
+name = "images-2901"
+description = "Shuyi Engine ticket 2901: better game images, measured against JPEG XL"
+version = "0.1.0"
+edition = "2024"
+publish = false
+license = "MIT OR Apache-2.0"
+
+[workspace]
+
+[features]
+# The encode helper's encoders, native only.
+encode = ["dep:oxipng", "dep:jixel", "dep:zune-jpegxl", "dep:zune-core", "dep:block_compression", "dep:ssimulacra2"]
+
+# `images`: the set, `measure` and `score`.
+[[bin]]
+name = "images"
+path = "src/main.rs"
+
+# The decode probe: the engine's decoders, natively and for wasm32-wasip1.
+[[bin]]
+name = "images-probe"
+path = "src/bin/images-probe.rs"
+
+# The encode helper: the pure-Rust encoders and SSIMULACRA 2.
+[[bin]]
+name = "images-encode"
+path = "src/bin/images-encode.rs"
+required-features = ["encode"]
+
+[dependencies]
+# The engine at the commit the measurements ran on (2026-12-02).
+shuyi-alloc-count = { git = "https://github.com/ibasho-corp/shuyi-engine", rev = "c04c046461edfd974b450415f0b317655e255652" }
+shuyi-assets = { git = "https://github.com/ibasho-corp/shuyi-engine", rev = "c04c046461edfd974b450415f0b317655e255652", default-features = false, features = ["std", "png", "jpeg", "webp", "qoi", "jpeg-xl"] }
+# The set's PNG and JPEG files, and the in-process candidates, by the
+# crates the engine decodes with.
+png = "0.18"
+zune-jpeg = { version = "0.5", default-features = false }
+qoi = { version = "0.4", default-features = false, features = ["alloc"] }
+image-webp = { version = "0.2", default-features = false }
+sha2 = { version = "0.11", default-features = false }
+# PNG, optimized: the baseline (MIT).
+oxipng = { version = "=10.2.1", optional = true, default-features = false, features = ["parallel", "zopfli"] }
+# JPEG XL in pure Rust, lossless and lossy (BSD-3-Clause OR Apache-2.0).
+jixel = { version = "=0.5.14", optional = true }
+# JPEG XL's fast lossless, in pure Rust (MIT OR Apache-2.0 OR Zlib).
+zune-jpegxl = { version = "=0.5.3", optional = true }
+zune-core = { version = "0.5", optional = true }
+# BC1 and BC7 blocks, encoded and decoded on the CPU (MIT).
+block_compression = { version = "=0.11.0", optional = true, default-features = false, features = ["bc15", "bc7"] }
+# SSIMULACRA 2, the perceptual score (BSD-2-Clause).
+ssimulacra2 = { version = "=0.5.1", optional = true }
+
+[lints.rust]
+unsafe_code = "forbid"
+
+# The engine's own lints (its root `Cargo.toml`).
+[lints.clippy]
+all = { level = "warn", priority = -1 }
+pedantic = { level = "warn", priority = -1 }
+module_name_repetitions = "allow"
+must_use_candidate = "allow"
+missing_errors_doc = "allow"
+missing_panics_doc = "allow"
+
+[profile.release]
+codegen-units = 1

@@ -1,0 +1,6 @@
+# On Windows the engine builds with the GNU toolchain and MSYS2's
+# mingw-w64 (`winget install -e --id MSYS2.MSYS2`, then
+# `pacman -S mingw-w64-x86_64-gcc`), as the engine's own config says.
+[target.x86_64-pc-windows-gnu]
+linker = "C:/msys64/mingw64/bin/gcc.exe"
+ar = "C:/msys64/mingw64/bin/ar.exe"

@@ -1,0 +1,6 @@
+target/
+tool/target/
+upscale/weights/
+coolchic/Cool-Chic/
+coolchic/inputs/
+coolchic/run/
