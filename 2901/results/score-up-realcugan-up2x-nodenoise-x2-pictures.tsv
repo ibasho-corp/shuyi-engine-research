@@ -1,0 +1,16 @@
+candidate	id	group	pixels	bytes	gpu_bytes	encode_ms	identical	psnr	ssim	ssimulacra2	native_ns	wasm_ns	peak_bytes	native_hash	wasm_hash	note
+up-realcugan-up2x-nodenoise-x2	zonked-foggy	painted	2073600	2700815	8294400	0.0	false	32.166	0.75061	28.276						
+up-realcugan-up2x-nodenoise-x2	kutejnikov-ruins	painted	2073600	1929672	8294400	0.0	false	39.204	0.95790	56.669						
+up-realcugan-up2x-nodenoise-x2	zonked-breeze	painted	2073600	1338151	8294400	0.0	false	37.352	0.96027	46.298						
+up-realcugan-up2x-nodenoise-x2	zonked-canyon	painted	2073600	2427345	8294400	0.0	false	32.771	0.90251	37.599						
+up-realcugan-up2x-nodenoise-x2	codeinferno-halloween	painted	2073600	1872426	8294400	0.0	false	38.875	0.97223	54.420						
+up-realcugan-up2x-nodenoise-x2	cole-oxbow	painted	1440000	1782729	5760000	0.0	false	35.523	0.89585	48.576						
+up-realcugan-up2x-nodenoise-x2	hiroshige-shono	painted	914112	1614158	3656448	0.0	false	27.992	0.71954	29.026						
+up-realcugan-up2x-nodenoise-x2	duncanson-kashmir	painted	1440000	1793976	5760000	0.0	false	34.189	0.87753	45.028						
+up-realcugan-up2x-nodenoise-x2	zonked-portrait	portrait	561600	682727	2246400	0.0	false	29.505	0.89706	42.720						
+up-realcugan-up2x-nodenoise-x2	wesnoth-gwiti	portrait	948640	590913	3794560	0.0	false	32.860	0.97971	61.919						
+up-realcugan-up2x-nodenoise-x2	pauliuw-demon	portrait	721224	570172	2884896	0.0	false	35.225	0.98330	71.655						
+up-realcugan-up2x-nodenoise-x2	hyptosis-faces	portrait	73728	154527	294912	0.0	false	23.145	0.83577	23.840						
+up-realcugan-up2x-nodenoise-x2	vermeer-study	portrait	796532	882959	3186128	0.0	false	32.901	0.79872	6.406						
+up-realcugan-up2x-nodenoise-x2	boucher-head	portrait	613700	770393	2454800	0.0	false	33.783	0.78378	44.996						
+up-realcugan-up2x-nodenoise-x2	sharaku-oniji	portrait	432000	603409	1728000	0.0	false	30.142	0.84182	38.366						

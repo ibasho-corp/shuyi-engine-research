@@ -1,0 +1,2 @@
+candidate	id	group	pixels	bytes	gpu_bytes	encode_ms	identical	psnr	ssim	ssimulacra2	native_ns	wasm_ns	peak_bytes	native_hash	wasm_hash	note
+coolchic-lo	zonked-foggy	painted	2073600	30183	8294400	0.0	false	32.921	0.75209	2.230						

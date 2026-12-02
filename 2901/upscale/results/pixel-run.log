@@ -1,0 +1,586 @@
+{
+  "sources": {
+    "tiles": {
+      "path": "examples/hello-grid/files/tiles.png",
+      "size": [
+        192,
+        24
+      ],
+      "rgba_colours": 9,
+      "rgb_colours_where_alpha_gt_0": 8,
+      "alpha_values": 2,
+      "rgba_colours_not_in_source": 0,
+      "pixels_not_in_source_palette_pct": 0.0,
+      "keeps_palette": true
+    },
+    "shore": {
+      "path": "crates/cli/tests/fixtures/corners/shore.png",
+      "size": [
+        192,
+        160
+      ],
+      "rgba_colours": 6,
+      "rgb_colours_where_alpha_gt_0": 6,
+      "alpha_values": 1,
+      "rgba_colours_not_in_source": 0,
+      "pixels_not_in_source_palette_pct": 0.0,
+      "keeps_palette": true
+    },
+    "options": {
+      "path": "examples/hello-grid/shots/options.png",
+      "size": [
+        384,
+        384
+      ],
+      "rgba_colours": 8,
+      "rgb_colours_where_alpha_gt_0": 8,
+      "alpha_values": 1,
+      "rgba_colours_not_in_source": 0,
+      "pixels_not_in_source_palette_pct": 0.0,
+      "keeps_palette": true
+    },
+    "atlas": {
+      "path": "examples/hello-grid/files/font/atlas.png",
+      "size": [
+        256,
+        288
+      ],
+      "rgba_colours": 2,
+      "rgb_colours_where_alpha_gt_0": 1,
+      "alpha_values": 2,
+      "rgba_colours_not_in_source": 0,
+      "pixels_not_in_source_palette_pct": 0.0,
+      "keeps_palette": true
+    }
+  },
+  "results": {
+    "nearest-x2": {
+      "tiles": {
+        "size": [
+          384,
+          48
+        ],
+        "rgba_colours": 9,
+        "rgb_colours_where_alpha_gt_0": 8,
+        "alpha_values": 2,
+        "rgba_colours_not_in_source": 0,
+        "pixels_not_in_source_palette_pct": 0.0,
+        "keeps_palette": true,
+        "cpu_s_python": 0.0
+      },
+      "shore": {
+        "size": [
+          384,
+          320
+        ],
+        "rgba_colours": 6,
+        "rgb_colours_where_alpha_gt_0": 6,
+        "alpha_values": 1,
+        "rgba_colours_not_in_source": 0,
+        "pixels_not_in_source_palette_pct": 0.0,
+        "keeps_palette": true,
+        "cpu_s_python": 0.0002
+      },
+      "options": {
+        "size": [
+          768,
+          768
+        ],
+        "rgba_colours": 8,
+        "rgb_colours_where_alpha_gt_0": 8,
+        "alpha_values": 1,
+        "rgba_colours_not_in_source": 0,
+        "pixels_not_in_source_palette_pct": 0.0,
+        "keeps_palette": true,
+        "cpu_s_python": 0.0014
+      },
+      "atlas": {
+        "size": [
+          512,
+          576
+        ],
+        "rgba_colours": 2,
+        "rgb_colours_where_alpha_gt_0": 1,
+        "alpha_values": 2,
+        "rgba_colours_not_in_source": 0,
+        "pixels_not_in_source_palette_pct": 0.0,
+        "keeps_palette": true,
+        "cpu_s_python": 0.0005
+      }
+    },
+    "nearest-x3": {
+      "tiles": {
+        "size": [
+          576,
+          72
+        ],
+        "rgba_colours": 9,
+        "rgb_colours_where_alpha_gt_0": 8,
+        "alpha_values": 2,
+        "rgba_colours_not_in_source": 0,
+        "pixels_not_in_source_palette_pct": 0.0,
+        "keeps_palette": true,
+        "cpu_s_python": 0.0002
+      },
+      "shore": {
+        "size": [
+          576,
+          480
+        ],
+        "rgba_colours": 6,
+        "rgb_colours_where_alpha_gt_0": 6,
+        "alpha_values": 1,
+        "rgba_colours_not_in_source": 0,
+        "pixels_not_in_source_palette_pct": 0.0,
+        "keeps_palette": true,
+        "cpu_s_python": 0.0004
+      },
+      "options": {
+        "size": [
+          1152,
+          1152
+        ],
+        "rgba_colours": 8,
+        "rgb_colours_where_alpha_gt_0": 8,
+        "alpha_values": 1,
+        "rgba_colours_not_in_source": 0,
+        "pixels_not_in_source_palette_pct": 0.0,
+        "keeps_palette": true,
+        "cpu_s_python": 0.0023
+      },
+      "atlas": {
+        "size": [
+          768,
+          864
+        ],
+        "rgba_colours": 2,
+        "rgb_colours_where_alpha_gt_0": 1,
+        "alpha_values": 2,
+        "rgba_colours_not_in_source": 0,
+        "pixels_not_in_source_palette_pct": 0.0,
+        "keeps_palette": true,
+        "cpu_s_python": 0.0012
+      }
+    },
+    "nearest-x4": {
+      "tiles": {
+        "size": [
+          768,
+          96
+        ],
+        "rgba_colours": 9,
+        "rgb_colours_where_alpha_gt_0": 8,
+        "alpha_values": 2,
+        "rgba_colours_not_in_source": 0,
+        "pixels_not_in_source_palette_pct": 0.0,
+        "keeps_palette": true,
+        "cpu_s_python": 0.0003
+      },
+      "shore": {
+        "size": [
+          768,
+          640
+        ],
+        "rgba_colours": 6,
+        "rgb_colours_where_alpha_gt_0": 6,
+        "alpha_values": 1,
+        "rgba_colours_not_in_source": 0,
+        "pixels_not_in_source_palette_pct": 0.0,
+        "keeps_palette": true,
+        "cpu_s_python": 0.0011
+      },
+      "options": {
+        "size": [
+          1536,
+          1536
+        ],
+        "rgba_colours": 8,
+        "rgb_colours_where_alpha_gt_0": 8,
+        "alpha_values": 1,
+        "rgba_colours_not_in_source": 0,
+        "pixels_not_in_source_palette_pct": 0.0,
+        "keeps_palette": true,
+        "cpu_s_python": 0.0056
+      },
+      "atlas": {
+        "size": [
+          1024,
+          1152
+        ],
+        "rgba_colours": 2,
+        "rgb_colours_where_alpha_gt_0": 1,
+        "alpha_values": 2,
+        "rgba_colours_not_in_source": 0,
+        "pixels_not_in_source_palette_pct": 0.0,
+        "keeps_palette": true,
+        "cpu_s_python": 0.0034
+      }
+    },
+    "epx-x2": {
+      "tiles": {
+        "size": [
+          384,
+          48
+        ],
+        "rgba_colours": 9,
+        "rgb_colours_where_alpha_gt_0": 8,
+        "alpha_values": 2,
+        "rgba_colours_not_in_source": 0,
+        "pixels_not_in_source_palette_pct": 0.0,
+        "keeps_palette": true,
+        "cpu_s_python": 0.0005
+      },
+      "shore": {
+        "size": [
+          384,
+          320
+        ],
+        "rgba_colours": 6,
+        "rgb_colours_where_alpha_gt_0": 6,
+        "alpha_values": 1,
+        "rgba_colours_not_in_source": 0,
+        "pixels_not_in_source_palette_pct": 0.0,
+        "keeps_palette": true,
+        "cpu_s_python": 0.0004
+      },
+      "options": {
+        "size": [
+          768,
+          768
+        ],
+        "rgba_colours": 8,
+        "rgb_colours_where_alpha_gt_0": 8,
+        "alpha_values": 1,
+        "rgba_colours_not_in_source": 0,
+        "pixels_not_in_source_palette_pct": 0.0,
+        "keeps_palette": true,
+        "cpu_s_python": 0.0016
+      },
+      "atlas": {
+        "size": [
+          512,
+          576
+        ],
+        "rgba_colours": 2,
+        "rgb_colours_where_alpha_gt_0": 1,
+        "alpha_values": 2,
+        "rgba_colours_not_in_source": 0,
+        "pixels_not_in_source_palette_pct": 0.0,
+        "keeps_palette": true,
+        "cpu_s_python": 0.001
+      }
+    },
+    "scale3x-x3": {
+      "tiles": {
+        "size": [
+          576,
+          72
+        ],
+        "rgba_colours": 9,
+        "rgb_colours_where_alpha_gt_0": 8,
+        "alpha_values": 2,
+        "rgba_colours_not_in_source": 0,
+        "pixels_not_in_source_palette_pct": 0.0,
+        "keeps_palette": true,
+        "cpu_s_python": 0.0004
+      },
+      "shore": {
+        "size": [
+          576,
+          480
+        ],
+        "rgba_colours": 6,
+        "rgb_colours_where_alpha_gt_0": 6,
+        "alpha_values": 1,
+        "rgba_colours_not_in_source": 0,
+        "pixels_not_in_source_palette_pct": 0.0,
+        "keeps_palette": true,
+        "cpu_s_python": 0.0011
+      },
+      "options": {
+        "size": [
+          1152,
+          1152
+        ],
+        "rgba_colours": 8,
+        "rgb_colours_where_alpha_gt_0": 8,
+        "alpha_values": 1,
+        "rgba_colours_not_in_source": 0,
+        "pixels_not_in_source_palette_pct": 0.0,
+        "keeps_palette": true,
+        "cpu_s_python": 0.0053
+      },
+      "atlas": {
+        "size": [
+          768,
+          864
+        ],
+        "rgba_colours": 2,
+        "rgb_colours_where_alpha_gt_0": 1,
+        "alpha_values": 2,
+        "rgba_colours_not_in_source": 0,
+        "pixels_not_in_source_palette_pct": 0.0,
+        "keeps_palette": true,
+        "cpu_s_python": 0.003
+      }
+    },
+    "epx-x4": {
+      "tiles": {
+        "size": [
+          768,
+          96
+        ],
+        "rgba_colours": 9,
+        "rgb_colours_where_alpha_gt_0": 8,
+        "alpha_values": 2,
+        "rgba_colours_not_in_source": 0,
+        "pixels_not_in_source_palette_pct": 0.0,
+        "keeps_palette": true,
+        "cpu_s_python": 0.0008
+      },
+      "shore": {
+        "size": [
+          768,
+          640
+        ],
+        "rgba_colours": 6,
+        "rgb_colours_where_alpha_gt_0": 6,
+        "alpha_values": 1,
+        "rgba_colours_not_in_source": 0,
+        "pixels_not_in_source_palette_pct": 0.0,
+        "keeps_palette": true,
+        "cpu_s_python": 0.0017
+      },
+      "options": {
+        "size": [
+          1536,
+          1536
+        ],
+        "rgba_colours": 8,
+        "rgb_colours_where_alpha_gt_0": 8,
+        "alpha_values": 1,
+        "rgba_colours_not_in_source": 0,
+        "pixels_not_in_source_palette_pct": 0.0,
+        "keeps_palette": true,
+        "cpu_s_python": 0.011
+      },
+      "atlas": {
+        "size": [
+          1024,
+          1152
+        ],
+        "rgba_colours": 2,
+        "rgb_colours_where_alpha_gt_0": 1,
+        "alpha_values": 2,
+        "rgba_colours_not_in_source": 0,
+        "pixels_not_in_source_palette_pct": 0.0,
+        "keeps_palette": true,
+        "cpu_s_python": 0.0057
+      }
+    },
+    "mmpx-x2": {
+      "tiles": {
+        "size": [
+          384,
+          48
+        ],
+        "rgba_colours": 9,
+        "rgb_colours_where_alpha_gt_0": 8,
+        "alpha_values": 2,
+        "rgba_colours_not_in_source": 0,
+        "pixels_not_in_source_palette_pct": 0.0,
+        "keeps_palette": true,
+        "cpu_s_python": 0.0105
+      },
+      "shore": {
+        "size": [
+          384,
+          320
+        ],
+        "rgba_colours": 6,
+        "rgb_colours_where_alpha_gt_0": 6,
+        "alpha_values": 1,
+        "rgba_colours_not_in_source": 0,
+        "pixels_not_in_source_palette_pct": 0.0,
+        "keeps_palette": true,
+        "cpu_s_python": 0.0889
+      },
+      "options": {
+        "size": [
+          768,
+          768
+        ],
+        "rgba_colours": 8,
+        "rgb_colours_where_alpha_gt_0": 8,
+        "alpha_values": 1,
+        "rgba_colours_not_in_source": 0,
+        "pixels_not_in_source_palette_pct": 0.0,
+        "keeps_palette": true,
+        "cpu_s_python": 0.2658
+      },
+      "atlas": {
+        "size": [
+          512,
+          576
+        ],
+        "rgba_colours": 2,
+        "rgb_colours_where_alpha_gt_0": 1,
+        "alpha_values": 2,
+        "rgba_colours_not_in_source": 0,
+        "pixels_not_in_source_palette_pct": 0.0,
+        "keeps_palette": true,
+        "cpu_s_python": 0.1437
+      }
+    },
+    "realesrgan-anime6b-x4": {
+      "tiles": {
+        "size": [
+          768,
+          96
+        ],
+        "rgba_colours": 5533,
+        "rgb_colours_where_alpha_gt_0": 4863,
+        "alpha_values": 2,
+        "rgba_colours_not_in_source": 5529,
+        "pixels_not_in_source_palette_pct": 40.15,
+        "keeps_palette": false
+      },
+      "shore": {
+        "size": [
+          768,
+          640
+        ],
+        "rgba_colours": 36974,
+        "rgb_colours_where_alpha_gt_0": 36974,
+        "alpha_values": 1,
+        "rgba_colours_not_in_source": 36970,
+        "pixels_not_in_source_palette_pct": 90.33,
+        "keeps_palette": false
+      },
+      "options": {
+        "size": [
+          1536,
+          1536
+        ],
+        "rgba_colours": 50483,
+        "rgb_colours_where_alpha_gt_0": 50483,
+        "alpha_values": 1,
+        "rgba_colours_not_in_source": 50478,
+        "pixels_not_in_source_palette_pct": 92.66,
+        "keeps_palette": false
+      },
+      "atlas": {
+        "size": [
+          1024,
+          1152
+        ],
+        "rgba_colours": 46828,
+        "rgb_colours_where_alpha_gt_0": 32058,
+        "alpha_values": 2,
+        "rgba_colours_not_in_source": 46826,
+        "pixels_not_in_source_palette_pct": 25.82,
+        "keeps_palette": false
+      }
+    },
+    "realesr-animevideov3-x4": {
+      "tiles": {
+        "size": [
+          768,
+          96
+        ],
+        "rgba_colours": 10731,
+        "rgb_colours_where_alpha_gt_0": 9738,
+        "alpha_values": 2,
+        "rgba_colours_not_in_source": 10727,
+        "pixels_not_in_source_palette_pct": 43.39,
+        "keeps_palette": false
+      },
+      "shore": {
+        "size": [
+          768,
+          640
+        ],
+        "rgba_colours": 43805,
+        "rgb_colours_where_alpha_gt_0": 43805,
+        "alpha_values": 1,
+        "rgba_colours_not_in_source": 43801,
+        "pixels_not_in_source_palette_pct": 92.29,
+        "keeps_palette": false
+      },
+      "options": {
+        "size": [
+          1536,
+          1536
+        ],
+        "rgba_colours": 111564,
+        "rgb_colours_where_alpha_gt_0": 111564,
+        "alpha_values": 1,
+        "rgba_colours_not_in_source": 111560,
+        "pixels_not_in_source_palette_pct": 97.85,
+        "keeps_palette": false
+      },
+      "atlas": {
+        "size": [
+          1024,
+          1152
+        ],
+        "rgba_colours": 190044,
+        "rgb_colours_where_alpha_gt_0": 99028,
+        "alpha_values": 2,
+        "rgba_colours_not_in_source": 190042,
+        "pixels_not_in_source_palette_pct": 48.55,
+        "keeps_palette": false
+      }
+    },
+    "realcugan-up2x-nodenoise-x2": {
+      "tiles": {
+        "size": [
+          384,
+          48
+        ],
+        "rgba_colours": 3281,
+        "rgb_colours_where_alpha_gt_0": 2734,
+        "alpha_values": 2,
+        "rgba_colours_not_in_source": 3277,
+        "pixels_not_in_source_palette_pct": 97.52,
+        "keeps_palette": false
+      },
+      "shore": {
+        "size": [
+          384,
+          320
+        ],
+        "rgba_colours": 12010,
+        "rgb_colours_where_alpha_gt_0": 12010,
+        "alpha_values": 1,
+        "rgba_colours_not_in_source": 12009,
+        "pixels_not_in_source_palette_pct": 99.96,
+        "keeps_palette": false
+      },
+      "options": {
+        "size": [
+          768,
+          768
+        ],
+        "rgba_colours": 40825,
+        "rgb_colours_where_alpha_gt_0": 40825,
+        "alpha_values": 1,
+        "rgba_colours_not_in_source": 40823,
+        "pixels_not_in_source_palette_pct": 97.59,
+        "keeps_palette": false
+      },
+      "atlas": {
+        "size": [
+          512,
+          576
+        ],
+        "rgba_colours": 93461,
+        "rgb_colours_where_alpha_gt_0": 39666,
+        "alpha_values": 2,
+        "rgba_colours_not_in_source": 93459,
+        "pixels_not_in_source_palette_pct": 87.53,
+        "keeps_palette": false
+      }
+    }
+  }
+}

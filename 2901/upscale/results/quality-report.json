@@ -1,0 +1,813 @@
+{
+  "torch": "2.15.0+cu132",
+  "cuda": "13.2",
+  "cudnn": 92600,
+  "gpu": "NVIDIA GeForce RTX 5090 Laptop GPU",
+  "cudnn_allow_tf32": true,
+  "matmul_allow_tf32": false,
+  "cudnn_benchmark": false,
+  "baselines_s": 5.634292499998992,
+  "realesrgan-anime6b": {
+    "file": "RealESRGAN_x4plus_anime_6B.pth",
+    "architecture": "ESRGAN",
+    "scale": 4,
+    "params": 4467779,
+    "supports_half": true,
+    "size_requirements": "SizeRequirements(minimum=2, multiple_of=1, square=False)",
+    "images": [
+      {
+        "id": "zonked-foggy",
+        "in": [
+          480,
+          270
+        ],
+        "out": [
+          1920,
+          1080
+        ],
+        "fp32_s": 0.1346763000037754
+      },
+      {
+        "id": "kutejnikov-ruins",
+        "in": [
+          480,
+          270
+        ],
+        "out": [
+          1920,
+          1080
+        ],
+        "fp32_s": 0.1299859999999171
+      },
+      {
+        "id": "zonked-breeze",
+        "in": [
+          480,
+          270
+        ],
+        "out": [
+          1920,
+          1080
+        ],
+        "fp32_s": 0.12175820000265958
+      },
+      {
+        "id": "zonked-canyon",
+        "in": [
+          480,
+          270
+        ],
+        "out": [
+          1920,
+          1080
+        ],
+        "fp32_s": 0.11886439999943832
+      },
+      {
+        "id": "codeinferno-halloween",
+        "in": [
+          480,
+          270
+        ],
+        "out": [
+          1920,
+          1080
+        ],
+        "fp32_s": 0.1200096000029589
+      },
+      {
+        "id": "cole-oxbow",
+        "in": [
+          400,
+          225
+        ],
+        "out": [
+          1600,
+          900
+        ],
+        "fp32_s": 0.0811697999961325
+      },
+      {
+        "id": "hiroshige-shono",
+        "in": [
+          276,
+          207
+        ],
+        "out": [
+          1104,
+          828
+        ],
+        "fp32_s": 0.04619029999594204
+      },
+      {
+        "id": "duncanson-kashmir",
+        "in": [
+          400,
+          225
+        ],
+        "out": [
+          1600,
+          900
+        ],
+        "fp32_s": 0.08009679999668151
+      },
+      {
+        "id": "zonked-portrait",
+        "in": [
+          156,
+          225
+        ],
+        "out": [
+          624,
+          900
+        ],
+        "fp32_s": 0.059951000002911314
+      },
+      {
+        "id": "wesnoth-gwiti",
+        "in": [
+          220,
+          269
+        ],
+        "out": [
+          880,
+          1076
+        ],
+        "fp32_s": 0.04489800000010291
+      },
+      {
+        "id": "pauliuw-demon",
+        "in": [
+          185,
+          243
+        ],
+        "out": [
+          740,
+          972
+        ],
+        "fp32_s": 0.031130600000324193
+      },
+      {
+        "id": "hyptosis-faces",
+        "in": [
+          96,
+          48
+        ],
+        "out": [
+          384,
+          192
+        ],
+        "fp32_s": 0.10652439999830676
+      },
+      {
+        "id": "vermeer-study",
+        "in": [
+          210,
+          236
+        ],
+        "out": [
+          840,
+          944
+        ],
+        "fp32_s": 0.036663300001237076
+      },
+      {
+        "id": "boucher-head",
+        "in": [
+          180,
+          212
+        ],
+        "out": [
+          720,
+          848
+        ],
+        "fp32_s": 0.025264700001571327
+      },
+      {
+        "id": "sharaku-oniji",
+        "in": [
+          120,
+          225
+        ],
+        "out": [
+          480,
+          900
+        ],
+        "fp32_s": 0.018608600003062747
+      }
+    ],
+    "fp32_total_s": 1.1557920000050217,
+    "out_mp": 18.299119999999995,
+    "fp32_ms_per_out_mp": 63.16107004080098,
+    "gpu_rerun_pixels_differing": {
+      "zonked-portrait": 0,
+      "zonked-foggy": 0
+    },
+    "fp16_total_s": 0.55692280002404,
+    "fp16_ms_per_out_mp": 30.434403404318907,
+    "fp16_vs_fp32": {
+      "zonked-foggy": {
+        "pixels_differing": 185683,
+        "max_abs": 1
+      },
+      "kutejnikov-ruins": {
+        "pixels_differing": 217479,
+        "max_abs": 1
+      },
+      "zonked-breeze": {
+        "pixels_differing": 231284,
+        "max_abs": 1
+      },
+      "zonked-canyon": {
+        "pixels_differing": 177265,
+        "max_abs": 2
+      },
+      "codeinferno-halloween": {
+        "pixels_differing": 137306,
+        "max_abs": 1
+      },
+      "cole-oxbow": {
+        "pixels_differing": 133558,
+        "max_abs": 1
+      },
+      "hiroshige-shono": {
+        "pixels_differing": 101218,
+        "max_abs": 2
+      },
+      "duncanson-kashmir": {
+        "pixels_differing": 132925,
+        "max_abs": 1
+      },
+      "zonked-portrait": {
+        "pixels_differing": 68277,
+        "max_abs": 2
+      },
+      "wesnoth-gwiti": {
+        "pixels_differing": 100167,
+        "max_abs": 3
+      },
+      "pauliuw-demon": {
+        "pixels_differing": 57757,
+        "max_abs": 1
+      },
+      "hyptosis-faces": {
+        "pixels_differing": 6301,
+        "max_abs": 1
+      },
+      "vermeer-study": {
+        "pixels_differing": 68598,
+        "max_abs": 1
+      },
+      "boucher-head": {
+        "pixels_differing": 62858,
+        "max_abs": 2
+      },
+      "sharaku-oniji": {
+        "pixels_differing": 52674,
+        "max_abs": 2
+      }
+    }
+  },
+  "realesr-animevideov3": {
+    "file": "realesr-animevideov3.pth",
+    "architecture": "RealESRGAN Compact",
+    "scale": 4,
+    "params": 621424,
+    "supports_half": true,
+    "size_requirements": "SizeRequirements(minimum=0, multiple_of=1, square=False)",
+    "images": [
+      {
+        "id": "zonked-foggy",
+        "in": [
+          480,
+          270
+        ],
+        "out": [
+          1920,
+          1080
+        ],
+        "fp32_s": 0.0077825000043958426
+      },
+      {
+        "id": "kutejnikov-ruins",
+        "in": [
+          480,
+          270
+        ],
+        "out": [
+          1920,
+          1080
+        ],
+        "fp32_s": 0.0077562000005855225
+      },
+      {
+        "id": "zonked-breeze",
+        "in": [
+          480,
+          270
+        ],
+        "out": [
+          1920,
+          1080
+        ],
+        "fp32_s": 0.009064899997611064
+      },
+      {
+        "id": "zonked-canyon",
+        "in": [
+          480,
+          270
+        ],
+        "out": [
+          1920,
+          1080
+        ],
+        "fp32_s": 0.007736400002613664
+      },
+      {
+        "id": "codeinferno-halloween",
+        "in": [
+          480,
+          270
+        ],
+        "out": [
+          1920,
+          1080
+        ],
+        "fp32_s": 0.007818099998985417
+      },
+      {
+        "id": "cole-oxbow",
+        "in": [
+          400,
+          225
+        ],
+        "out": [
+          1600,
+          900
+        ],
+        "fp32_s": 0.004957299999659881
+      },
+      {
+        "id": "hiroshige-shono",
+        "in": [
+          276,
+          207
+        ],
+        "out": [
+          1104,
+          828
+        ],
+        "fp32_s": 0.003488499998638872
+      },
+      {
+        "id": "duncanson-kashmir",
+        "in": [
+          400,
+          225
+        ],
+        "out": [
+          1600,
+          900
+        ],
+        "fp32_s": 0.004937699995934963
+      },
+      {
+        "id": "zonked-portrait",
+        "in": [
+          156,
+          225
+        ],
+        "out": [
+          624,
+          900
+        ],
+        "fp32_s": 0.002431200002320111
+      },
+      {
+        "id": "wesnoth-gwiti",
+        "in": [
+          220,
+          269
+        ],
+        "out": [
+          880,
+          1076
+        ],
+        "fp32_s": 0.0034178999994765036
+      },
+      {
+        "id": "pauliuw-demon",
+        "in": [
+          185,
+          243
+        ],
+        "out": [
+          740,
+          972
+        ],
+        "fp32_s": 0.0029492000030586496
+      },
+      {
+        "id": "hyptosis-faces",
+        "in": [
+          96,
+          48
+        ],
+        "out": [
+          384,
+          192
+        ],
+        "fp32_s": 0.0038582999986829236
+      },
+      {
+        "id": "vermeer-study",
+        "in": [
+          210,
+          236
+        ],
+        "out": [
+          840,
+          944
+        ],
+        "fp32_s": 0.0030123000033199787
+      },
+      {
+        "id": "boucher-head",
+        "in": [
+          180,
+          212
+        ],
+        "out": [
+          720,
+          848
+        ],
+        "fp32_s": 0.0024845999942044728
+      },
+      {
+        "id": "sharaku-oniji",
+        "in": [
+          120,
+          225
+        ],
+        "out": [
+          480,
+          900
+        ],
+        "fp32_s": 0.0018693000019993633
+      }
+    ],
+    "fp32_total_s": 0.07356440000148723,
+    "out_mp": 18.299119999999995,
+    "fp32_ms_per_out_mp": 4.020105884954427,
+    "gpu_rerun_pixels_differing": {
+      "zonked-portrait": 0,
+      "zonked-foggy": 0
+    },
+    "fp16_total_s": 0.04305069999099942,
+    "fp16_ms_per_out_mp": 2.352610398259557,
+    "fp16_vs_fp32": {
+      "zonked-foggy": {
+        "pixels_differing": 218466,
+        "max_abs": 1
+      },
+      "kutejnikov-ruins": {
+        "pixels_differing": 272890,
+        "max_abs": 1
+      },
+      "zonked-breeze": {
+        "pixels_differing": 281604,
+        "max_abs": 1
+      },
+      "zonked-canyon": {
+        "pixels_differing": 143631,
+        "max_abs": 1
+      },
+      "codeinferno-halloween": {
+        "pixels_differing": 87609,
+        "max_abs": 1
+      },
+      "cole-oxbow": {
+        "pixels_differing": 141396,
+        "max_abs": 1
+      },
+      "hiroshige-shono": {
+        "pixels_differing": 100069,
+        "max_abs": 1
+      },
+      "duncanson-kashmir": {
+        "pixels_differing": 137264,
+        "max_abs": 1
+      },
+      "zonked-portrait": {
+        "pixels_differing": 38815,
+        "max_abs": 1
+      },
+      "wesnoth-gwiti": {
+        "pixels_differing": 51289,
+        "max_abs": 1
+      },
+      "pauliuw-demon": {
+        "pixels_differing": 62281,
+        "max_abs": 2
+      },
+      "hyptosis-faces": {
+        "pixels_differing": 5441,
+        "max_abs": 1
+      },
+      "vermeer-study": {
+        "pixels_differing": 34926,
+        "max_abs": 1
+      },
+      "boucher-head": {
+        "pixels_differing": 45086,
+        "max_abs": 1
+      },
+      "sharaku-oniji": {
+        "pixels_differing": 44664,
+        "max_abs": 1
+      }
+    },
+    "cpu": [
+      {
+        "id": "zonked-portrait",
+        "out_mp": 0.5616,
+        "cpu_s": 0.05783240000164369,
+        "ms_per_out_mp": 102.97792023084703,
+        "pixels_differing_from_gpu": 18543,
+        "max_abs_vs_gpu": 1,
+        "threads": 24
+      },
+      {
+        "id": "hiroshige-shono",
+        "out_mp": 0.914112,
+        "cpu_s": 0.09409660000528675,
+        "ms_per_out_mp": 102.93771442152246,
+        "pixels_differing_from_gpu": 54939,
+        "max_abs_vs_gpu": 1,
+        "threads": 24
+      }
+    ]
+  },
+  "realcugan-up2x-nodenoise": {
+    "file": "up2x-latest-no-denoise.pth",
+    "architecture": "RealCUGAN",
+    "scale": 2,
+    "params": 1284598,
+    "supports_half": true,
+    "size_requirements": "SizeRequirements(minimum=32, multiple_of=1, square=False)",
+    "images": [
+      {
+        "id": "zonked-foggy",
+        "in": [
+          960,
+          540
+        ],
+        "out": [
+          1920,
+          1080
+        ],
+        "fp32_s": 0.10032669999782229
+      },
+      {
+        "id": "kutejnikov-ruins",
+        "in": [
+          960,
+          540
+        ],
+        "out": [
+          1920,
+          1080
+        ],
+        "fp32_s": 0.09596440000314033
+      },
+      {
+        "id": "zonked-breeze",
+        "in": [
+          960,
+          540
+        ],
+        "out": [
+          1920,
+          1080
+        ],
+        "fp32_s": 0.0951095999989775
+      },
+      {
+        "id": "zonked-canyon",
+        "in": [
+          960,
+          540
+        ],
+        "out": [
+          1920,
+          1080
+        ],
+        "fp32_s": 0.09901879999961238
+      },
+      {
+        "id": "codeinferno-halloween",
+        "in": [
+          960,
+          540
+        ],
+        "out": [
+          1920,
+          1080
+        ],
+        "fp32_s": 0.09906390000105603
+      },
+      {
+        "id": "cole-oxbow",
+        "in": [
+          800,
+          450
+        ],
+        "out": [
+          1600,
+          900
+        ],
+        "fp32_s": 0.0680731000029482
+      },
+      {
+        "id": "hiroshige-shono",
+        "in": [
+          552,
+          414
+        ],
+        "out": [
+          1104,
+          828
+        ],
+        "fp32_s": 0.04143379999732133
+      },
+      {
+        "id": "duncanson-kashmir",
+        "in": [
+          800,
+          450
+        ],
+        "out": [
+          1600,
+          900
+        ],
+        "fp32_s": 0.07097779999457998
+      },
+      {
+        "id": "zonked-portrait",
+        "in": [
+          312,
+          450
+        ],
+        "out": [
+          624,
+          900
+        ],
+        "fp32_s": 0.023649299997487105
+      },
+      {
+        "id": "wesnoth-gwiti",
+        "in": [
+          440,
+          539
+        ],
+        "out": [
+          880,
+          1078
+        ],
+        "fp32_s": 0.04180639999685809
+      },
+      {
+        "id": "pauliuw-demon",
+        "in": [
+          371,
+          486
+        ],
+        "out": [
+          742,
+          972
+        ],
+        "fp32_s": 0.03126530000008643
+      },
+      {
+        "id": "hyptosis-faces",
+        "in": [
+          192,
+          96
+        ],
+        "out": [
+          384,
+          192
+        ],
+        "fp32_s": 0.009278099998482503
+      },
+      {
+        "id": "vermeer-study",
+        "in": [
+          421,
+          473
+        ],
+        "out": [
+          842,
+          946
+        ],
+        "fp32_s": 0.033810799999628216
+      },
+      {
+        "id": "boucher-head",
+        "in": [
+          361,
+          425
+        ],
+        "out": [
+          722,
+          850
+        ],
+        "fp32_s": 0.025401499995496124
+      },
+      {
+        "id": "sharaku-oniji",
+        "in": [
+          240,
+          450
+        ],
+        "out": [
+          480,
+          900
+        ],
+        "fp32_s": 0.01759899999888148
+      }
+    ],
+    "fp32_total_s": 0.852778499982378,
+    "out_mp": 18.309535999999994,
+    "fp32_ms_per_out_mp": 46.575647792624466,
+    "gpu_rerun_pixels_differing": {
+      "zonked-portrait": 6367,
+      "zonked-foggy": 27018
+    },
+    "fp16_total_s": 0.424981599986495,
+    "fp16_ms_per_out_mp": 23.21094319301675,
+    "fp16_vs_fp32": {
+      "zonked-foggy": {
+        "pixels_differing": 383027,
+        "max_abs": 2
+      },
+      "kutejnikov-ruins": {
+        "pixels_differing": 438119,
+        "max_abs": 2
+      },
+      "zonked-breeze": {
+        "pixels_differing": 455945,
+        "max_abs": 2
+      },
+      "zonked-canyon": {
+        "pixels_differing": 296208,
+        "max_abs": 2
+      },
+      "codeinferno-halloween": {
+        "pixels_differing": 293180,
+        "max_abs": 2
+      },
+      "cole-oxbow": {
+        "pixels_differing": 205560,
+        "max_abs": 1
+      },
+      "hiroshige-shono": {
+        "pixels_differing": 160518,
+        "max_abs": 1
+      },
+      "duncanson-kashmir": {
+        "pixels_differing": 213040,
+        "max_abs": 2
+      },
+      "zonked-portrait": {
+        "pixels_differing": 60266,
+        "max_abs": 1
+      },
+      "wesnoth-gwiti": {
+        "pixels_differing": 62692,
+        "max_abs": 2
+      },
+      "pauliuw-demon": {
+        "pixels_differing": 92825,
+        "max_abs": 2
+      },
+      "hyptosis-faces": {
+        "pixels_differing": 11251,
+        "max_abs": 1
+      },
+      "vermeer-study": {
+        "pixels_differing": 99775,
+        "max_abs": 2
+      },
+      "boucher-head": {
+        "pixels_differing": 83017,
+        "max_abs": 1
+      },
+      "sharaku-oniji": {
+        "pixels_differing": 71199,
+        "max_abs": 1
+      }
+    }
+  }
+}

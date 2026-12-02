@@ -1,0 +1,23 @@
+[package]
+name = "zcc-harness"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+# Standalone: not part of any outer workspace.
+[workspace]
+
+[features]
+default = ["codec"]
+# Without it the binary only reads and hashes the files: the "empty harness"
+# whose .wasm size is subtracted to get the decoder's own cost.
+codec = ["dep:zencoolchic"]
+
+[dependencies]
+zencoolchic = { git = "https://github.com/imazen/zencoolchic", rev = "6df2675ebe6be117669f77eb715ac2aa98ef9749", features = ["std"], optional = true }
+
+[profile.release]
+opt-level = 3
+lto = "fat"
+codegen-units = 1
+strip = true
